@@ -57,6 +57,12 @@ const services: LinkGroup = {
 			description: "Suivi des projets d'Eirbware",
 			url: 'https://projects.eirb.fr/eirbware/projets',
 			icon: 'icons/projects.png'
+		},
+    {
+			name: 'Compte EirbConnect',
+			description: "Changement de mot de passe du compte EirbConnect",
+			url: 'https://connect.vpn.eirb.fr/realms/eirb/protocol/openid-connect/auth?response_type=code&client_id=eirb&redirect_uri=https://eirb.fr&kc_action=UPDATE_PASSWORD',
+			icon: 'favicon/android-chrome-192x192.png'
 		}
   ],
 };
